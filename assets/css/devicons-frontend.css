@@ -1,0 +1,42 @@
+.devicons-el-icon {
+	display: inline-block;
+	line-height: 1;
+	vertical-align: middle;
+}
+
+.devicons-el-icon.devicons-el-align-center {
+	display: block;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.devicons-el-icon.devicons-el-align-left {
+	display: block;
+	text-align: left;
+}
+
+.devicons-el-icon.devicons-el-align-right {
+	display: block;
+	text-align: right;
+}
+
+.devicons-el-icon a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.devicons-el-icon-wrap {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.devicons-el-icon-wrap.devicons-el-hover-grow:hover {
+	transform: scale(1.15);
+}
+
+.devicons-el-icon-wrap.devicons-el-hover-spin:hover {
+	transform: rotate(360deg);
+}

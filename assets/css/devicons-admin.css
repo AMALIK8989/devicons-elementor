@@ -1,0 +1,95 @@
+.devicons-el-admin-wrap {
+	max-width: 1100px;
+}
+
+.devicons-el-settings-box {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px 20px;
+	max-width: 640px;
+	margin-top: 20px;
+}
+
+.devicons-el-settings-box label {
+	font-weight: 600;
+}
+
+.devicons-el-admin-tools {
+	margin: 20px 0;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+.devicons-el-colored-toggle {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	color: #3c434a;
+}
+
+.devicons-el-admin-tools input[type="text"] {
+	width: 100%;
+	max-width: 420px;
+	padding: 8px 12px;
+	font-size: 14px;
+}
+
+.devicons-el-admin-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+	gap: 10px;
+	margin-bottom: 30px;
+}
+
+.devicons-el-admin-icon {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 14px 8px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+	text-align: center;
+	transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.devicons-el-admin-icon:hover {
+	border-color: #2271b1;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.devicons-el-admin-icon i {
+	font-size: 34px;
+	color: #2c3338;
+}
+
+.devicons-el-admin-icon span {
+	font-size: 11px;
+	color: #646970;
+	word-break: break-word;
+}
+
+.devicons-el-shortcode-box {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 20px;
+	max-width: 640px;
+}
+
+.devicons-el-shortcode-row {
+	display: flex;
+	gap: 8px;
+}
+
+.devicons-el-shortcode-row input {
+	flex: 1;
+	font-family: Consolas, Monaco, monospace;
+	padding: 8px 10px;
+}
